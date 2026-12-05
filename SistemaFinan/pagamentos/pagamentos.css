@@ -107,6 +107,16 @@ button:hover {
     text-decoration: none;
 }
 
+.item-content-sair {
+    margin-left: 20px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    color: red;
+    text-decoration: none;
+    
+}
+
 #item-img {
     width: 25px;
     filter: brightness(0) saturate(100%)
@@ -697,4 +707,37 @@ main {
         min-width: auto;
     }
 
+}
+
+
+
+/* MODAL DE SAÍDA */
+
+.modal-sair {
+    width: 450px;
+}
+
+/* MENSAGEM */
+
+#mensagem-sair {
+    color: rgb(101, 101, 101);
+}
+
+/* BOTÃO CANCELAR */
+
+#cancelar-sair {
+    background-color: white;
+    border: 1px solid rgb(100, 110, 110);
+    color: rgb(100, 110, 110);
+}
+
+/* BOTÃO CONFIRMAR */
+
+#confirmar-sair {
+    background-color: rgba(0, 221, 105);
+    color: white;
+}
+
+#confirmar-sair:hover {
+    background-color: rgb(0, 200, 95);
 }

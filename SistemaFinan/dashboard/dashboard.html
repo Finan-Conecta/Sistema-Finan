@@ -1,11 +1,13 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Dashboard</title>
     <link rel="stylesheet" href="dashboard.css">
 </head>
+
 <body>
     <div class="menu">
         <header class="logo-box">
@@ -51,10 +53,10 @@
         </nav>
         <footer>
             <button id="button-sair">
-                <div class="item-content">
+                <span class="item-content-sair">
                     <img id="item-img-sair" src="/Sistema-Finan/SistemaFinan/imgs/sair.svg" alt="">
                     Sair
-                </div>
+                </span>
             </button>
         </footer>
     </div>
@@ -64,7 +66,7 @@
         </nav>
         <main>
             <header class="main-header">
-                <h2 class="tittle-main-header">Olá, Myllene!</h2>
+                <h2 class="tittle-main-header">Olá, Bem Vindo!</h2>
                 <p>Acompanhe os principais indicadores financeiros.</p>
             </header>
             <section class="box-cards">
@@ -83,5 +85,33 @@
             </section>
         </main>
     </div>
+
+    <!-- MODAL DE SAÍDA -->
+
+    <div class="modal-overlay" id="modal-sair">
+        <div class="modal modal-sair">
+            <header class="modal-header">
+                <div>
+                    <h2>Sair do Sistema</h2>
+                    <p id="mensagem-sair">
+                        Tem certeza de que deseja sair?
+                    </p>
+                </div>
+            </header>
+            <div class="botoes-modal">
+                <button type="button" id="cancelar-sair">
+                    Cancelar
+                </button>
+                <button type="button" id="confirmar-sair">
+                    Confirmar
+                </button>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="/Sistema-Finan/SistemaFinan/dashboard/dashboard.js"></script>
+
 </body>
+
 </html>

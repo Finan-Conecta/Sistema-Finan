@@ -66,10 +66,10 @@
 
         <footer>
             <button id="button-sair">
-                <div class="item-content">
+                <span class="item-content-sair">
                     <img id="item-img-sair" src="/Sistema-Finan/SistemaFinan/imgs/sair.svg" alt="">
                     Sair
-                </div>
+                </span>
             </button>
         </footer>
 
@@ -410,6 +410,36 @@
 
     </div>
 
+    <!-- MODAL DE SAÍDA -->
+
+    <div class="modal-overlay" id="modal-sair">
+
+        <div class="modal modal-sair">
+
+            <header class="modal-header">
+                <div>
+                    <h2>Sair do Sistema</h2>
+                    <p id="mensagem-sair">
+                        Tem certeza de que deseja sair?
+                    </p>
+                </div>
+            </header>
+
+            <div class="botoes-modal">
+
+                <button type="button" id="cancelar-sair">
+                    Cancelar
+                </button>
+
+                <button type="button" id="confirmar-sair">
+                    Confirmar
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
 
     <script src="/Sistema-Finan/SistemaFinan/despesas/despesas.js"></script>
 
